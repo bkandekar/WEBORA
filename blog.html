@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | Website Design, SEO &amp; Growth Guides | WEBORA</title>
+    <meta
+      name="description"
+      content="Read practical guides from WEBORA on website design, development speed, local SEO, e-commerce conversion, and generating leads for Indian businesses."
+    />
+    <link rel="canonical" href="https://webora.in/blog.html" />
+    <meta property="og:title" content="WEBORA Blog | Website Design, SEO & Growth Guides" />
+    <meta
+      property="og:description"
+      content="Practical articles on web design, local SEO, e-commerce, and business growth for Indian businesses."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://webora.in/blog.html" />
+    <meta property="og:image" content="https://webora.in/images/webora-og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WEBORA Website Design and Development Agency" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://webora.in/images/webora-og-preview.jpg" />
+    <meta name="twitter:title" content="WEBORA Blog" />
+    <meta
+      name="twitter:description"
+      content="Practical articles on web design, local SEO, e-commerce, and business growth."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Blog</span>
+          </nav>
+          <p class="eyebrow">WEBORA Editorial</p>
+          <h1>Practical Guides to Grow Your Business Online.</h1>
+          <p class="page-hero-lead">
+            Actionable articles on website design, performance, local SEO, e-commerce conversion, and turning smartphone visitors into enquiries.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-light">
+        <div class="container">
+          <div id="blog-featured-slot"></div>
+
+          <div class="blog-controls">
+            <div class="blog-search-wrap">
+              <svg class="blog-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35" />
+              </svg>
+              <label class="sr-only" for="blog-search-input">Search blog articles</label>
+              <input
+                type="search"
+                id="blog-search-input"
+                class="blog-search-input"
+                placeholder="Search by title, category, or topic..."
+              />
+            </div>
+
+            <div class="filter-bar" id="blog-filter-bar" role="group" aria-label="Filter articles by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="website-design" aria-pressed="false">Website Design</button>
+              <button type="button" class="filter-btn" data-filter="website-development" aria-pressed="false">Website Development</button>
+              <button type="button" class="filter-btn" data-filter="seo-digital-marketing" aria-pressed="false">SEO &amp; Digital Marketing</button>
+              <button type="button" class="filter-btn" data-filter="ecommerce-tips" aria-pressed="false">E-commerce Tips</button>
+              <button type="button" class="filter-btn" data-filter="business-growth" aria-pressed="false">Business Growth</button>
+            </div>
+          </div>
+
+          <div class="blog-grid" id="blog-listing-grid" aria-live="polite">
+            <div class="blog-empty-state" style="grid-column: 1 / -1;">
+              <h3>Loading articles...</h3>
+              <p>Fetching published posts from our blog index.</p>
+            </div>
+          </div>
+
+          <nav class="pagination" id="blog-pagination" aria-label="Article pagination"></nav>
+        </div>
+      </section>
+
+      <section class="section section-white" aria-label="Subscribe for article updates">
+        <div class="container-narrow" style="text-align: center;">
+          <p class="eyebrow">Stay Updated</p>
+          <h2 class="section-title">Get New Website Growth Guides Directly.</h2>
+          <p class="section-subtitle" style="margin-bottom: 24px;">
+            Share your email and confirm via WhatsApp whenever you want new practical articles sent your way.
+          </p>
+          <form data-newsletter-form style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:520px;margin:0 auto;">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              class="form-input"
+              placeholder="you@business.com"
+              required
+              style="flex:1 1 240px;"
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+            <div class="form-status" data-form-status role="status" aria-live="polite" style="width:100%;"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-label="Free website consultation">
+        <div class="container">
+          <p class="eyebrow">Need Hands-On Help?</p>
+          <h2>Let WEBORA Build Your Next High-Converting Website.</h2>
+          <p>Request a free consultation or website audit with transparent timelines and pricing.</p>
+          <div class="final-cta-actions">
+            <button type="button" class="btn btn-primary" data-open-enquiry="Free Website Audit">
+              Get Free Consultation
+            </button>
+            <a href="index.html" class="btn btn-secondary">Back to Homepage</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="script.js" defer></script>
+  </body>
+</html>

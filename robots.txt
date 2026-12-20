@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update domain URL before production launch (REPLACE WITH REAL DETAILS)
+Sitemap: https://webora.in/sitemap.xml

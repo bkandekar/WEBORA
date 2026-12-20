@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>WEBORA Blog</title>
+    <link>https://webora.in/blog.html</link>
+    <description>Practical website design, development, SEO, and growth guides for Indian businesses.</description>
+    <language>en-in</language>
+    <item>
+      <title>The Practical Website Design Guide for Indian Small Businesses</title>
+      <link>https://webora.in/post-website-design-guide-indian-businesses.html</link>
+      <guid>https://webora.in/post-website-design-guide-indian-businesses.html</guid>
+      <description>A complete breakdown of layout hierarchy, mobile usability, pricing transparency, trust signals, and enquiry paths that turn visitors into customers across India.</description>
+      <pubDate>Fri, 18 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Website Design</category>
+    </item>
+    <item>
+      <title>How Much Does a Business Website Cost in India? (Honest Breakdown)</title>
+      <link>https://webora.in/post-business-website-cost-india.html</link>
+      <guid>https://webora.in/post-business-website-cost-india.html</guid>
+      <description>A transparent breakdown of starter, growth, and e-commerce website pricing in India—plus recurring costs and smart questions to ask before hiring.</description>
+      <pubDate>Tue, 15 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Business Growth</category>
+    </item>
+    <item>
+      <title>Local SEO Checklist: Help Nearby Customers Find You on Google</title>
+      <link>https://webora.in/post-local-seo-guide-small-business.html</link>
+      <guid>https://webora.in/post-local-seo-guide-small-business.html</guid>
+      <description>A complete local SEO playbook connecting your Google Business Profile, service pages, schema markup, reviews, and site speed for steady nearby enquiries.</description>
+      <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+      <category>SEO &amp; Digital Marketing</category>
+    </item>
+    <item>
+      <title>7 Practical Steps to Make Your Business Website Load Faster</title>
+      <link>https://webora.in/post-website-speed-checklist.html</link>
+      <guid>https://webora.in/post-website-speed-checklist.html</guid>
+      <description>Seven practical engineering habits that keep business websites fast on Indian mobile networks, improve SEO rankings, and prevent visitor drop-offs.</description>
+      <pubDate>Sun, 06 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Website Development</category>
+    </item>
+    <item>
+      <title>E-commerce Product Page Tips That Turn Browsers Into Buyers</title>
+      <link>https://webora.in/post-ecommerce-product-page-tips.html</link>
+      <guid>https://webora.in/post-ecommerce-product-page-tips.html</guid>
+      <description>Fix the hidden product page friction points that cause Indian online shoppers to hesitate or abandon their carts on mobile devices.</description>
+      <pubDate>Sun, 29 Nov 2026 03:30:00 GMT</pubDate>
+      <category>E-commerce Tips</category>
+    </item>
+    <item>
+      <title>Why Local Clinics, Gyms &amp; Institutes Win More Leads With WhatsApp CTAs</title>
+      <link>https://webora.in/post-clinic-gym-whatsapp-lead-funnels.html</link>
+      <guid>https://webora.in/post-clinic-gym-whatsapp-lead-funnels.html</guid>
+      <description>Make it effortless for high-intent local prospects to ask about fees, batch timings, or appointments in one tap—without replacing structured enquiry forms.</description>
+      <pubDate>Sun, 22 Nov 2026 03:30:00 GMT</pubDate>
+      <category>Business Growth</category>
+    </item>
+  </channel>
+</rss>

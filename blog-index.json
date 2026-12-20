@@ -1,0 +1,134 @@
+[
+  {
+    "id": "webora-001",
+    "slug": "website-design-guide-indian-businesses",
+    "title": "The Practical Website Design Guide for Indian Small Businesses",
+    "excerpt": "A complete breakdown of layout hierarchy, mobile usability, pricing transparency, trust signals, and enquiry paths that turn visitors into customers across India.",
+    "category": "Website Design",
+    "tags": [
+      "Website Design",
+      "Small Business",
+      "UI/UX",
+      "Conversion",
+      "India"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/blog_website_design_guide_1797748419450.webp",
+    "imageAlt": "Web designer desk with a tablet showing clean website wireframes and navy and gold color swatches",
+    "publishDate": "2026-12-18",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "8 min read",
+    "featured": true
+  },
+  {
+    "id": "webora-002",
+    "slug": "business-website-cost-india",
+    "title": "How Much Does a Business Website Cost in India? (Honest Breakdown)",
+    "excerpt": "A transparent breakdown of starter, growth, and e-commerce website pricing in India—plus recurring costs and smart questions to ask before hiring.",
+    "category": "Business Growth",
+    "tags": [
+      "Pricing",
+      "Business Growth",
+      "Website Cost",
+      "India",
+      "Planning"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/blog_business_cost_india_1797748419511.webp",
+    "imageAlt": "Indian business owner reviewing website project plans and budget on a laptop in a modern office",
+    "publishDate": "2026-12-15",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "8 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-003",
+    "slug": "local-seo-guide-small-business",
+    "title": "Local SEO Checklist: Help Nearby Customers Find You on Google",
+    "excerpt": "A complete local SEO playbook connecting your Google Business Profile, service pages, schema markup, reviews, and site speed for steady nearby enquiries.",
+    "category": "SEO & Digital Marketing",
+    "tags": [
+      "Local SEO",
+      "Google Search",
+      "Digital Marketing",
+      "Small Business",
+      "Kolhapur"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/blog_local_seo_guide_1797748421146.webp",
+    "imageAlt": "Smartphone and laptop showing a clean city map interface representing local SEO visibility",
+    "publishDate": "2026-12-11",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "7 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-004",
+    "slug": "website-speed-checklist",
+    "title": "7 Practical Steps to Make Your Business Website Load Faster",
+    "excerpt": "Seven practical engineering habits that keep business websites fast on Indian mobile networks, improve SEO rankings, and prevent visitor drop-offs.",
+    "category": "Website Development",
+    "tags": [
+      "Performance",
+      "Website Development",
+      "Core Web Vitals",
+      "HTML/CSS",
+      "SEO"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/blog_web_performance_speed_1797748420970.webp",
+    "imageAlt": "Minimalist dark aluminum developer laptop on a slate desk representing fast web engineering",
+    "publishDate": "2026-12-06",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "7 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-005",
+    "slug": "ecommerce-product-page-tips",
+    "title": "E-commerce Product Page Tips That Turn Browsers Into Buyers",
+    "excerpt": "Fix the hidden product page friction points that cause Indian online shoppers to hesitate or abandon their carts on mobile devices.",
+    "category": "E-commerce Tips",
+    "tags": [
+      "E-commerce",
+      "Conversion",
+      "Retail",
+      "Mobile Checkout",
+      "Product Pages"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/portfolio_ecommerce_retail_1797746992285.webp",
+    "imageAlt": "Artisanal homeware ceramics beside a sleek laptop displaying an online e-commerce store",
+    "publishDate": "2026-11-29",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "7 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-006",
+    "slug": "clinic-gym-whatsapp-lead-funnels",
+    "title": "Why Local Clinics, Gyms & Institutes Win More Leads With WhatsApp CTAs",
+    "excerpt": "Make it effortless for high-intent local prospects to ask about fees, batch timings, or appointments in one tap—without replacing structured enquiry forms.",
+    "category": "Business Growth",
+    "tags": [
+      "WhatsApp",
+      "Lead Generation",
+      "Clinics",
+      "Gyms",
+      "Local Business"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "/src/assets/images/portfolio_healthcare_clinic_1797746993163.webp",
+    "imageAlt": "Private medical clinic reception with appointment booking website open on a laptop",
+    "publishDate": "2026-11-22",
+    "publishTime": "09:00",
+    "updatedDate": "2026-12-20",
+    "readingTime": "7 min read",
+    "featured": false
+  }
+]

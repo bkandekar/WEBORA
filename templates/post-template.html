@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{META_TITLE}}</title>
+    <meta name="description" content="{{META_DESCRIPTION}}" />
+    <link rel="canonical" href="{{CANONICAL_URL}}" />
+    <meta property="og:title" content="{{META_TITLE}}" />
+    <meta property="og:description" content="{{META_DESCRIPTION}}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="{{CANONICAL_URL}}" />
+    <meta property="og:image" content="{{OG_IMAGE_URL}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{OG_IMAGE_ALT}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{META_TITLE}}" />
+    <meta name="twitter:description" content="{{META_DESCRIPTION}}" />
+    <meta name="twitter:image" content="{{OG_IMAGE_URL}}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {{JSON_LD}}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <header class="article-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="blog.html">Blog</a>
+            <span aria-hidden="true">/</span>
+            <a href="{{CATEGORY_URL}}">{{CATEGORY}}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{{TITLE}}</span>
+          </nav>
+
+          <div class="meta-line">
+            <a href="{{CATEGORY_URL}}" class="meta-cat">{{CATEGORY}}</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>{{PUBLISH_DATE_DISPLAY}}</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Updated {{UPDATED_DATE_DISPLAY}}</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>{{READING_TIME}}</span>
+          </div>
+
+          <h1>{{TITLE}}</h1>
+          <p class="page-hero-lead" style="margin-bottom: 10px;">{{EXCERPT}}</p>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); margin: 0;">By {{AUTHOR}}</p>
+        </div>
+      </header>
+
+      <div class="container article-hero-image">
+        <div class="article-hero-frame">
+          {{FEATURED_MEDIA_HTML}}
+        </div>
+      </div>
+
+      <div class="container article-layout">
+        <aside class="article-sidebar" aria-label="Table of contents">
+          <div class="toc-box" id="toc-box">
+            <h2 class="toc-heading">
+              <button
+                type="button"
+                class="toc-toggle"
+                id="toc-toggle-btn"
+                aria-expanded="false"
+                aria-controls="article-toc-list"
+              >
+                <span class="toc-title">On This Page</span>
+                <svg class="toc-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h2>
+            <ul class="toc-list" id="article-toc-list" hidden></ul>
+          </div>
+        </aside>
+
+        <div>
+          <article class="article-content">
+            {{ARTICLE_BODY_HTML}}
+          </article>
+
+          <section
+            class="share-panel"
+            aria-label="Share this article"
+            data-share-panel
+            data-share-title="{{TITLE_ATTR}}"
+            data-share-category="{{CATEGORY_ATTR}}"
+          >
+            <h3>Share This Article</h3>
+            <p class="share-panel-sub">Found this guide helpful? Send it to a business owner or team member.</p>
+            <div class="share-buttons">
+              <a class="share-btn share-btn-whatsapp" data-share="whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                Share on WhatsApp
+              </a>
+              <a class="share-btn" data-share="facebook" href="#" target="_blank" rel="noopener noreferrer">
+                Share on Facebook
+              </a>
+              <a class="share-btn" data-share="linkedin" href="#" target="_blank" rel="noopener noreferrer">
+                Share on LinkedIn
+              </a>
+              <a class="share-btn" data-share="x" href="#" target="_blank" rel="noopener noreferrer">
+                Share on X
+              </a>
+              <button type="button" class="share-btn" data-share="copy">
+                Copy Article Link
+              </button>
+              <button type="button" class="share-btn" data-share="native" hidden>
+                Share via Device
+              </button>
+            </div>
+
+            <div class="instagram-help">
+              <strong>Sharing on Instagram?</strong>
+              Instagram does not support direct public web-link sharing buttons. To share this article on Instagram, copy the article link below and paste it into an Instagram Story Link Sticker, your bio, or a direct message.
+              <div class="instagram-help-actions">
+                <button type="button" class="btn btn-navy btn-sm" data-share="ig-copy">Copy Link for Instagram</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-share="ig-card">Download Story Card Image</button>
+              </div>
+            </div>
+          </section>
+
+          <nav class="article-nav" aria-label="Previous and next articles">
+            {{PREV_NEXT_HTML}}
+          </nav>
+        </div>
+      </div>
+
+      {{RELATED_SECTION_HTML}}
+
+      <section class="final-cta" aria-label="Consultation call to action">
+        <div class="container">
+          <p class="eyebrow">Need Help With Your Website?</p>
+          <h2>Turn These Ideas Into a Faster, Higher-Converting Site.</h2>
+          <p>Share your goals and we will reply with honest recommendations, timelines, and transparent pricing.</p>
+          <div class="final-cta-actions">
+            <button type="button" class="btn btn-primary" data-open-enquiry="Website Design">
+              Get Free Consultation
+            </button>
+            <a href="blog.html" class="btn btn-secondary">Browse All Articles</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
