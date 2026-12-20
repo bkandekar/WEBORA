@@ -367,7 +367,16 @@ function run() {
       categorySlug: slugify(data.category),
       tags: Array.isArray(data.tags) ? data.tags : [],
       author: data.author || 'WEBORA Editorial Team',
-      featuredImage: data.featuredImage || '',
+      featuredImage: (() => {
+        let img = String(data.featuredImage || '').trim();
+        if (img && !/^https?:\/\//i.test(img) && !img.startsWith('data:')) {
+          img = img.replace(/^\/+/, '');
+          if (!fs.existsSync(path.join(ROOT, img))) {
+            console.warn(`WARNING: Article ${file} references missing featuredImage "${img}"`);
+          }
+        }
+        return img;
+      })(),
       imageAlt: data.imageAlt || data.title,
       publishDate: data.publishDate,
       publishTime: data.publishTime || '09:00',

@@ -8,7 +8,7 @@ excerpt: "Planning a business website in Kolhapur? Understand what affects websi
 category: "Website Design"
 tags: ["Website Design Cost", "Kolhapur Businesses", "Business Website", "Website Development", "Small Business Marketing"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/website-design-cost-in-kolhapur.webp"
+featuredImage: "images/website-design-cost-in-kolhapur.webp"
 imageAlt: "Professional WEBORA business website displayed on a laptop in a modern workspace with Kolhapur architecture in the background"
 publishDate: "2026-12-20"
 publishTime: "00:00"
