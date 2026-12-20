@@ -8,7 +8,7 @@ excerpt: "A transparent breakdown of starter, growth, and e-commerce website pri
 category: "Business Growth"
 tags: ["Pricing", "Business Growth", "Website Cost", "India", "Planning"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/blog_business_cost_india_1797748419511.webp"
+featuredImage: "images/blog_business_cost_india_1797748419511.webp"
 imageAlt: "Indian business owner reviewing website project plans and budget on a laptop in a modern office"
 publishDate: "2026-12-15"
 publishTime: "09:00"

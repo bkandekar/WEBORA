@@ -34,6 +34,7 @@ export default defineConfig(() => {
             'style.css',
             'script.js',
             'robots.txt',
+            '.nojekyll',
             'blog-index.json',
             'sitemap.xml',
             'rss.xml',

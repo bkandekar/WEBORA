@@ -8,7 +8,7 @@ excerpt: "A complete breakdown of layout hierarchy, mobile usability, pricing tr
 category: "Website Design"
 tags: ["Website Design", "Small Business", "UI/UX", "Conversion", "India"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/blog_website_design_guide_1797748419450.webp"
+featuredImage: "images/blog_website_design_guide_1797748419450.webp"
 imageAlt: "Web designer desk with a tablet showing clean website wireframes and navy and gold color swatches"
 publishDate: "2026-12-18"
 publishTime: "09:00"

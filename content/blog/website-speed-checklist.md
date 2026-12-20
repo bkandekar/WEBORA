@@ -8,7 +8,7 @@ excerpt: "Seven practical engineering habits that keep business websites fast on
 category: "Website Development"
 tags: ["Performance", "Website Development", "Core Web Vitals", "HTML/CSS", "SEO"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/blog_web_performance_speed_1797748420970.webp"
+featuredImage: "images/blog_web_performance_speed_1797748420970.webp"
 imageAlt: "Minimalist dark aluminum developer laptop on a slate desk representing fast web engineering"
 publishDate: "2026-12-06"
 publishTime: "09:00"

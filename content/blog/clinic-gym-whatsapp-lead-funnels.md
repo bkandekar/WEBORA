@@ -8,7 +8,7 @@ excerpt: "Make it effortless for high-intent local prospects to ask about fees, 
 category: "Business Growth"
 tags: ["WhatsApp", "Lead Generation", "Clinics", "Gyms", "Local Business"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/portfolio_healthcare_clinic_1797746993163.webp"
+featuredImage: "images/portfolio_healthcare_clinic_1797746993163.webp"
 imageAlt: "Private medical clinic reception with appointment booking website open on a laptop"
 publishDate: "2026-11-22"
 publishTime: "09:00"

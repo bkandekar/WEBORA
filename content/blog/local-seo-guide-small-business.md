@@ -8,7 +8,7 @@ excerpt: "A complete local SEO playbook connecting your Google Business Profile,
 category: "SEO & Digital Marketing"
 tags: ["Local SEO", "Google Search", "Digital Marketing", "Small Business", "Kolhapur"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/blog_local_seo_guide_1797748421146.webp"
+featuredImage: "images/blog_local_seo_guide_1797748421146.webp"
 imageAlt: "Smartphone and laptop showing a clean city map interface representing local SEO visibility"
 publishDate: "2026-12-11"
 publishTime: "09:00"

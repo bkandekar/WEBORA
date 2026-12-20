@@ -598,7 +598,8 @@ ${rssItems}
         (entry.endsWith('.html') && !entry.startsWith('post-') && !entry.startsWith('category-')) ||
         entry === 'style.css' ||
         entry === 'script.js' ||
-        entry === 'robots.txt'
+        entry === 'robots.txt' ||
+        entry === '.nojekyll'
       ) {
         fs.copyFileSync(path.join(ROOT, entry), path.join(OUT_DIR, entry));
       }

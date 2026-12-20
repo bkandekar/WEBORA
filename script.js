@@ -55,7 +55,7 @@ const WEBORA_SAMPLE_DATA = {
       title: 'Arogya Dental & Skin Clinic',
       category: 'Website Design',
       result: 'Sample Result: +62% online appointment requests in 90 days',
-      image: '/src/assets/images/portfolio_healthcare_clinic_1797746993163.webp',
+      image: 'images/portfolio_healthcare_clinic_1797746993163.webp',
       alt: 'Modern dental and medical clinic reception displaying a calm appointment booking website',
       href: 'project-1.html'
     },
@@ -64,7 +64,7 @@ const WEBORA_SAMPLE_DATA = {
       title: 'KalaCraft Homeware Store',
       category: 'E-commerce',
       result: 'Sample Result: 2.1x mobile checkout completion after launch',
-      image: '/src/assets/images/portfolio_ecommerce_retail_1797746992285.webp',
+      image: 'images/portfolio_ecommerce_retail_1797746992285.webp',
       alt: 'Artisanal Indian homeware ceramics styled beside an online e-commerce storefront',
       href: 'project-2.html'
     },
@@ -73,7 +73,7 @@ const WEBORA_SAMPLE_DATA = {
       title: 'IronCore Fitness Studio',
       category: 'Landing Page',
       result: 'Sample Result: 140+ trial pass enquiries in first 60 days',
-      image: '/src/assets/images/portfolio_fitness_studio_1797746992541.webp',
+      image: 'images/portfolio_fitness_studio_1797746992541.webp',
       alt: 'Boutique modern strength training gym interior with warm recessed ceiling lighting',
       href: 'project-3.html'
     },

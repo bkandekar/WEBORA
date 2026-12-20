@@ -8,7 +8,7 @@ excerpt: "Fix the hidden product page friction points that cause Indian online s
 category: "E-commerce Tips"
 tags: ["E-commerce", "Conversion", "Retail", "Mobile Checkout", "Product Pages"]
 author: "WEBORA Editorial Team"
-featuredImage: "/src/assets/images/portfolio_ecommerce_retail_1797746992285.webp"
+featuredImage: "images/portfolio_ecommerce_retail_1797746992285.webp"
 imageAlt: "Artisanal homeware ceramics beside a sleek laptop displaying an online e-commerce store"
 publishDate: "2026-11-29"
 publishTime: "09:00"
