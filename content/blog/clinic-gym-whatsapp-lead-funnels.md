@@ -1,5 +1,5 @@
 ---
-id: "webora-006"
+id: "1"
 slug: "clinic-gym-whatsapp-lead-funnels"
 title: "Why Local Clinics, Gyms & Institutes Win More Leads With WhatsApp CTAs"
 metaTitle: "WhatsApp Lead Funnels for Clinics, Gyms & Institutes | WEBORA"

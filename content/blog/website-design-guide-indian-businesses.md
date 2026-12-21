@@ -1,5 +1,5 @@
 ---
-id: "webora-001"
+id: "6"
 slug: "website-design-guide-indian-businesses"
 title: "The Practical Website Design Guide for Indian Small Businesses"
 metaTitle: "Website Design Guide for Indian Small Businesses (2026) | WEBORA"

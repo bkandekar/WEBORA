@@ -1,5 +1,5 @@
 ---
-id: "webora-005"
+id: "2"
 slug: "ecommerce-product-page-tips"
 title: "E-commerce Product Page Tips That Turn Browsers Into Buyers"
 metaTitle: "E-commerce Product Page Tips for Higher Sales (2026) | WEBORA"

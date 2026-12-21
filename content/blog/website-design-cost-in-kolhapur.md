@@ -1,5 +1,5 @@
 ---
-id: webora-post-10
+id: "7"
 slug: website-design-cost-in-kolhapur
 title: "Website Design Cost in Kolhapur: What Local Businesses Should Expect to Pay"
 metaTitle: "Website Design Cost in Kolhapur | WEBORA"

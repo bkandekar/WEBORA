@@ -1,5 +1,5 @@
 ---
-id: "webora-003"
+id: "4"
 slug: "local-seo-guide-small-business"
 title: "Local SEO Checklist: Help Nearby Customers Find You on Google"
 metaTitle: "Local SEO Checklist for Indian Businesses (2026) | WEBORA"

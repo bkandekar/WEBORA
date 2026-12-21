@@ -1,5 +1,5 @@
 ---
-id: "webora-007"
+id: "9"
 slug: "landing-page-mistakes-2027"
 title: "5 Landing Page Mistakes That Waste Paid Ad Budget (And How to Fix Them)"
 metaTitle: "5 Landing Page Mistakes That Waste Ad Budget | WEBORA"

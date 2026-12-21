@@ -1,5 +1,5 @@
 ---
-id: webora-post-11
+id: "8"
 slug: website-maintenance-cost-in-india
 title: "Website Maintenance Cost in India: Yearly Charges Explained"
 metaTitle: "Website Maintenance Cost in India | WEBORA"

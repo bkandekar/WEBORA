@@ -1,5 +1,5 @@
 ---
-id: "webora-002"
+id: "5"
 slug: "business-website-cost-india"
 title: "How Much Does a Business Website Cost in India? (Honest Breakdown)"
 metaTitle: "Business Website Cost in India (2026) — Pricing Guide | WEBORA"

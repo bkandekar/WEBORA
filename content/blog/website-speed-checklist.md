@@ -1,5 +1,5 @@
 ---
-id: "webora-004"
+id: "3"
 slug: "website-speed-checklist"
 title: "7 Practical Steps to Make Your Business Website Load Faster"
 metaTitle: "7 Steps to Speed Up Your Business Website (2026) | WEBORA"
