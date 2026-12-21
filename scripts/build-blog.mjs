@@ -229,11 +229,20 @@ function markdownToHtml(md) {
       continue;
     }
 
-    // Unordered list
+    // Unordered list (supports task checkboxes: - [ ] / - [x])
     if (/^\s*[-*]\s+/.test(line)) {
       const items = [];
       while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
-        items.push(`<li>${renderInline(lines[i].replace(/^\s*[-*]\s+/, ''))}</li>`);
+        const itemText = lines[i].replace(/^\s*[-*]\s+/, '');
+        const checkMatch = itemText.match(/^\[([ xX])\]\s+(.+)$/);
+        if (checkMatch) {
+          const checked = checkMatch[1].toLowerCase() === 'x';
+          items.push(
+            `<li style="list-style:none;"><span aria-hidden="true" style="display:inline-block;margin-right:8px;font-weight:700;color:${checked ? '#0F766E' : '#9AA6BD'};">${checked ? '&#9745;' : '&#9744;'}</span>${renderInline(checkMatch[2])}</li>`
+          );
+        } else {
+          items.push(`<li>${renderInline(itemText)}</li>`);
+        }
         i++;
       }
       out.push(`<ul>${items.join('')}</ul>`);
