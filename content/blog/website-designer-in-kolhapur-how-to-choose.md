@@ -10,11 +10,11 @@ tags: ["Website Designer Kolhapur", "Website Design", "Local Business", "Hiring 
 author: "WEBORA Editorial Team"
 featuredImage: "images/blog/website-designer-in-kolhapur-how-to-choose.webp"
 imageAlt: "Kolhapur business owner reviewing a mobile website design with a website designer"
-publishDate: "2026-12-22"
+publishDate: "2026-12-23"
 publishTime: "00:00"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 readingTime: "8 min read"
-status: "published"
+status: "scheduled"
 featured: false
 ---
 
