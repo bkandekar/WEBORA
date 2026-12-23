@@ -2,8 +2,12 @@ name: Daily Blog Publish & Deploy
 
 on:
   schedule:
-    # Runs daily at 09:05 AM IST (03:35 UTC)
-    - cron: '35 3 * * *'
+    # GitHub uses UTC. IST = UTC + 5:30
+    - cron: '37 18 * * *'   # 12:07 AM IST (main run)
+    - cron: '17 19 * * *'   # 12:47 AM IST (backup)
+    - cron: '47 0 * * *'    # 6:17 AM IST (backup)
+    - cron: '47 3 * * *'    # 9:17 AM IST (backup)
+    - cron: '53 7 * * *'    # 1:23 PM IST (backup)
   push:
     branches:
       - main
