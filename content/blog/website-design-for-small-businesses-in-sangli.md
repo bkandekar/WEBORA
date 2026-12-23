@@ -8,7 +8,7 @@ excerpt: "A practical website planning guide for Sangli traders, clinics, classe
 category: "Website Design"
 tags: ["Sangli Business", "Website Design", "Small Business", "Local Enquiries"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/website-design-for-small-businesses-in-sangli.webp"
+featuredImage: "images/website-design-for-small-businesses-in-sangli.webp"
 imageAlt: "Small business owner in Sangli checking a shop website on a mobile phone"
 publishDate: "2026-12-24"
 publishTime: "00:00"
@@ -72,7 +72,7 @@ Check that your site has:
 - Short forms with only necessary fields
 - A menu that opens easily
 
-Our guide on [website speed for Indian small businesses](post-why-website-speed-matters-for-indian-small-businesses.html) explains why quick pages matter. Test your own site on mobile data, not only on office Wi-Fi.
+Our guide on [how to make your business website load faster](post-website-speed-checklist.html) explains why quick pages matter. Test your own site on mobile data, not only on office Wi-Fi.
 
 ## 5. Make Enquiries Easy
 
@@ -80,7 +80,7 @@ Every important page should offer a next step. A visitor should not have to sear
 
 A WhatsApp button with a ready-written message works well for many small businesses. For example, a button on a product page can open a chat that already names the product. This saves typing and tells you what the person wants.
 
-Read more about [WhatsApp-first lead capture in India](post-why-whatsapp-first-lead-capture-wins-in-india.html). Also keep a phone option, since some customers would rather speak to you. Decide who will reply, and by when.
+Read more about [how WhatsApp buttons help local businesses get leads](post-clinic-gym-whatsapp-lead-funnels.html). Also keep a phone option, since some customers would rather speak to you. Decide who will reply, and by when.
 
 ## 6. Help Local Customers Find You
 

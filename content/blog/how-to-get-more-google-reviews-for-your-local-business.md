@@ -8,7 +8,7 @@ excerpt: "Honest, practical ways for local businesses to collect genuine Google 
 category: "SEO & Digital Marketing"
 tags: ["Google Reviews", "Local SEO", "Customer Trust", "Google Business Profile"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/how-to-get-more-google-reviews-for-your-local-business.webp"
+featuredImage: "images/how-to-get-more-google-reviews-for-your-local-business.webp"
 imageAlt: "Customer scanning a review QR code at a local business counter"
 publishDate: "2026-12-28"
 publishTime: "00:00"
@@ -42,7 +42,7 @@ You need a verified Google Business Profile before you can manage reviews proper
 
 Then add real photos, so a reviewer can easily recognise your business. Search your own business name and confirm that only one listing appears.
 
-If you have not prepared these basics, start with our [local SEO checklist for clinics, gyms and coaching classes](post-local-seo-checklist-for-clinics-and-coaching-institutes.html). It covers points that help many types of local business. Check that your category is right as well.
+If you have not prepared these basics, start with our [local SEO checklist for small businesses](post-local-seo-guide-small-business.html). It covers points that help many types of local business. Check that your category is right as well.
 
 ## 3. Create a Review Link and QR Code
 
@@ -74,7 +74,7 @@ Many Indian businesses already talk to customers on WhatsApp. One short message 
 
 For example: "Hello, thank you for visiting us. Your honest feedback helps other customers. Here is our review link."
 
-Send it only to real customers who are comfortable receiving messages from you. One gentle reminder is enough. You can read about [WhatsApp-first lead capture in India](post-why-whatsapp-first-lead-capture-wins-in-india.html) to understand how to build respectful chat habits. Save the message so staff can reuse it.
+Send it only to real customers who are comfortable receiving messages from you. One gentle reminder is enough. You can read about [how WhatsApp buttons help local businesses get leads](post-clinic-gym-whatsapp-lead-funnels.html) to see how a simple chat button brings enquiries. Save the message so staff can reuse it.
 
 ## 6. Follow the Rules
 
@@ -102,7 +102,7 @@ You can guide website visitors to read your Google reviews with a simple link. I
 
 Never invent testimonials. Place real feedback near contact buttons, where visitors are deciding.
 
-Learn more about [designing a service website that gets calls](post-how-to-design-a-service-website-that-gets-calls.html) so that trust and action work together on the same page. Remove a quote if the customer asks.
+Learn more about [getting more enquiries from your website](post-how-to-get-more-leads-from-your-website.html) so that trust and action work together on the same page. Remove a quote if the customer asks.
 
 ## 9. Turn Feedback Into Improvements
 

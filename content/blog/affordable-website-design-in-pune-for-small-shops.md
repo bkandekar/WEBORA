@@ -8,7 +8,7 @@ excerpt: "How Pune shop owners can keep website costs sensible without losing th
 category: "Website Design"
 tags: ["Website Design Pune", "Small Shops", "Affordable Website", "Retail Business"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/affordable-website-design-in-pune-for-small-shops.webp"
+featuredImage: "images/affordable-website-design-in-pune-for-small-shops.webp"
 imageAlt: "Pune shop owner viewing a simple product page on a smartphone at the counter"
 publishDate: "2026-12-26"
 publishTime: "00:00"
@@ -56,7 +56,7 @@ Put your budget into the parts that affect a buying decision.
 - Call, WhatsApp and map buttons
 - Accurate timings and address
 
-Fancy animations, background videos and unusual effects usually add work without helping the customer. Our article on [why website speed matters for Indian small businesses](post-why-website-speed-matters-for-indian-small-businesses.html) explains why a lighter design can serve you better. Ask to see these on your own phone.
+Fancy animations, background videos and unusual effects usually add work without helping the customer. Our article on [how to make your business website load faster](post-website-speed-checklist.html) explains why a lighter design can serve you better. Ask to see these on your own phone.
 
 ## 4. Save Money by Preparing Content
 
@@ -78,7 +78,7 @@ Online payment, cart and delivery features add cost and daily work. Many shops c
 
 A customer views a product, taps the button and sends a message. You confirm stock, price and delivery in the chat. This keeps the process familiar for both sides.
 
-Read [why WhatsApp-first lead capture wins in India](post-why-whatsapp-first-lead-capture-wins-in-india.html) for more on this approach. Move to a full store when manual orders become hard to manage. Keep one person responsible for replies.
+Read [how WhatsApp buttons help local businesses get leads](post-clinic-gym-whatsapp-lead-funnels.html) for more on this approach. Move to a full store when manual orders become hard to manage. Keep one person responsible for replies.
 
 ## 6. Watch for Hidden Charges
 

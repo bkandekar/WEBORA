@@ -8,7 +8,7 @@ excerpt: "Find out why your business listing is missing or hard to find on Googl
 category: "SEO & Digital Marketing"
 tags: ["Google Maps", "Local SEO", "Business Profile", "Troubleshooting"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/why-your-business-is-not-showing-on-google-maps.webp"
+featuredImage: "images/why-your-business-is-not-showing-on-google-maps.webp"
 imageAlt: "Business owner checking why a shop listing is missing on a phone map"
 publishDate: "2026-12-29"
 publishTime: "00:00"
@@ -70,7 +70,7 @@ Your main category tells Google what your business is. A wrong or very broad cat
 
 Choose the closest match and add only genuine secondary categories. Then list your services in simple words.
 
-Check the map pin, address, phone, website and hours. Use the same details everywhere. Our [local SEO checklist for clinics, gyms and coaching classes](post-local-seo-checklist-for-clinics-and-coaching-institutes.html) helps you review these points in order. Check for suggested edits too.
+Check the map pin, address, phone, website and hours. Use the same details everywhere. Our [local SEO checklist for small businesses](post-local-seo-guide-small-business.html) helps you review these points in order. Check for suggested edits too.
 
 ## 6. Understand Distance, Relevance and Prominence
 
@@ -90,7 +90,7 @@ Your website gives Google more information about your services and location. It 
 - Embedded or linked map
 - Fast mobile pages
 
-Read [why website speed matters for Indian small businesses](post-why-website-speed-matters-for-indian-small-businesses.html) if your pages open slowly. A better site supports your listing, though it does not promise a ranking.
+Read [how to make your business website load faster](post-website-speed-checklist.html) if your pages open slowly. A better site supports your listing, though it does not promise a ranking.
 
 Test every contact button after updates.
 
@@ -100,7 +100,7 @@ Do not change everything every few days. Make accurate edits, note the date and 
 
 Ask customers for honest reviews, add real photos and keep hours current. Check the performance section of your profile to see calls, direction requests and views.
 
-When people do find you, help them act. This guide on [designing a service website that gets calls](post-how-to-design-a-service-website-that-gets-calls.html) shows how to make contact easier. Keep a simple monthly note.
+When people do find you, help them act. This guide on [getting more enquiries from your website](post-how-to-get-more-leads-from-your-website.html) shows how to make contact easier. Keep a simple monthly note.
 
 ## 9. Know When to Ask for Help
 

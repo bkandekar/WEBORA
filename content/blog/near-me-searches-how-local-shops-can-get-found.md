@@ -8,7 +8,7 @@ excerpt: "A simple guide to showing up when nearby customers search for what you
 category: "SEO & Digital Marketing"
 tags: ["Near Me Searches", "Local SEO", "Google Business Profile", "Local Shops"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/near-me-searches-how-local-shops-can-get-found.webp"
+featuredImage: "images/near-me-searches-how-local-shops-can-get-found.webp"
 imageAlt: "Person searching for a nearby shop on a smartphone while walking through a market"
 publishDate: "2026-12-30"
 publishTime: "00:00"
@@ -65,7 +65,7 @@ A nearby customer is often on mobile data and in a hurry. Your page should open 
 
 Show the service, locality, timings and contact buttons on the first screen. Keep images light and remove pop-ups that block the page.
 
-See [why website speed matters for Indian small businesses](post-why-website-speed-matters-for-indian-small-businesses.html) for more detail. Test your pages on an ordinary phone, not only on your computer. A friend's phone is a useful second test.
+See [how to make your business website load faster](post-website-speed-checklist.html) for more detail. Test your pages on an ordinary phone, not only on your computer. A friend's phone is a useful second test.
 
 ## 5. Keep Your Details Consistent
 
@@ -73,7 +73,7 @@ Your name, address and phone number should match across your profile, website, s
 
 Old numbers and earlier addresses create doubt. Search for your shop name and number, then correct what you can.
 
-Add a landmark that local people know. It helps a visitor who is following directions. Our [local SEO checklist for clinics, gyms and coaching classes](post-local-seo-checklist-for-clinics-and-coaching-institutes.html) gives a practical order for this kind of review. Update all of them together when anything changes.
+Add a landmark that local people know. It helps a visitor who is following directions. Our [local SEO checklist for small businesses](post-local-seo-guide-small-business.html) gives a practical order for this kind of review. Update all of them together when anything changes.
 
 ## 6. Earn Genuine Reviews
 
@@ -89,7 +89,7 @@ Someone searching nearby wants to call, message or visit. Remove extra steps.
 
 Use a tap-to-call button, a WhatsApp link and a directions link. Make sure someone replies during your listed hours.
 
-This is where [WhatsApp-first lead capture](post-why-whatsapp-first-lead-capture-wins-in-india.html) can help, especially when a customer wants to check stock or price before walking over. Keep your replies short and accurate. Test each button yourself every week.
+This is where [a WhatsApp enquiry button](post-clinic-gym-whatsapp-lead-funnels.html) can help, especially when a customer wants to check stock or price before walking over. Keep your replies short and accurate. Test each button yourself every week.
 
 ## 8. Track What Is Working
 

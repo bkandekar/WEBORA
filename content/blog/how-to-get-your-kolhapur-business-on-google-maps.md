@@ -8,7 +8,7 @@ excerpt: "A step-by-step guide for Kolhapur business owners to create, verify an
 category: "SEO & Digital Marketing"
 tags: ["Google Maps", "Google Business Profile", "Kolhapur Business", "Local SEO"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/how-to-get-your-kolhapur-business-on-google-maps.webp"
+featuredImage: "images/how-to-get-your-kolhapur-business-on-google-maps.webp"
 imageAlt: "Kolhapur shop owner checking a business location on a map app"
 publishDate: "2026-12-27"
 publishTime: "00:00"
@@ -85,7 +85,7 @@ A verified profile with little information gives people no reason to choose you.
 
 Write the description in natural language. Say what you do, where you are and whom you serve. Keep special holiday timings updated.
 
-If you have a website, link it so customers can read more. Our guide on [why a professional website matters for local businesses](post-why-professional-website-matters-for-local-businesses-2026.html) explains how the two support each other. Ask someone else to check for spelling mistakes.
+If you have a website, link it so customers can read more. If you are planning one, see our [website design guide for Indian small businesses](post-website-design-guide-indian-businesses.html). Ask someone else to check for spelling mistakes.
 
 ## 7. Keep the Profile Active
 
@@ -97,7 +97,7 @@ Treat your profile like your shop board. It should always be correct.
 - Answer customer messages and questions where available
 - Check for suggested edits to your details
 
-Our [local SEO checklist for clinics, gyms and coaching classes](post-local-seo-checklist-for-clinics-and-coaching-institutes.html) gives you a routine that many local businesses can adapt. Set a fixed weekly reminder for this.
+Our [local SEO checklist for small businesses](post-local-seo-guide-small-business.html) gives you a routine that many local businesses can adapt. Set a fixed weekly reminder for this.
 
 ## 8. Connect Maps Visits to Enquiries
 
@@ -105,7 +105,7 @@ Getting seen is the first step. The next is turning views into calls and visits.
 
 Make sure your phone is answered during listed hours. If you add a website link, send people to a page with clear services and contact buttons.
 
-This guide to [designing a service website that gets calls](post-how-to-design-a-service-website-that-gets-calls.html) can help. Also remember that Maps order depends on relevance, distance and how well known a business is. No one can guarantee you the top spot. Note how callers found you.
+This guide to [getting more enquiries from your website](post-how-to-get-more-leads-from-your-website.html) can help. Also remember that Maps order depends on relevance, distance and how well known a business is. No one can guarantee you the top spot. Note how callers found you.
 
 ## 9. Avoid Mistakes That Cause Trouble
 
