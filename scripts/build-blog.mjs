@@ -366,15 +366,15 @@ function run() {
     }
 
     const post = {
-      id: data.id,
-      slug: data.slug,
-      title: data.title,
-      metaTitle: data.metaTitle || `${data.title} | WEBORA`,
-      metaDescription: data.metaDescription || data.excerpt || '',
-      excerpt: data.excerpt || '',
-      category: data.category,
-      categorySlug: slugify(data.category),
-      tags: Array.isArray(data.tags) ? data.tags : [],
+  id: data.id,
+  slug: data.slug,
+  title: data.title,
+  metaTitle: data.metaTitle || `${data.title} | WEBORA`,
+  metaDescription: data.metaDescription || data.excerpt || '',
+  excerpt: data.excerpt || '',
+  category: data.category,
+  categorySlug: slugify(data.category).replace('e-commerce', 'ecommerce'),
+  tags: Array.isArray(data.tags) ? data.tags : [],
       author: data.author || 'WEBORA Editorial Team',
       featuredImage: (() => {
         let img = String(data.featuredImage || '').trim();
