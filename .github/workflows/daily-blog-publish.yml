@@ -1,36 +1,57 @@
-name: Daily Blog Publish Trigger
-
-# Rebuilds the Cloudflare site every day so that scheduled articles whose
-# publishDate + publishTime (IST) have arrived go live automatically.
-# 03:35 UTC = 09:05 AM IST. Add more cron lines if you use other publish times.
-# Do NOT run this every hour: Cloudflare Pages Free allows about 500 builds per month.
+name: Build and Deploy WEBORA Site
 
 on:
+  push:
+    branches:
+      - main
+
   schedule:
-  - cron: "35 0 * * *"   # 6:05 AM IST
-  - cron: "35 3 * * *"   # 9:05 AM IST (बॅकअप)
+  - cron: "35 0 * * *"
+
   workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  trigger:
+  build:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Trigger Cloudflare Pages build
-        env:
-          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
-        run: |
-          if [ -z "$HOOK" ]; then
-            echo "Secret CLOUDFLARE_DEPLOY_HOOK is missing."
-            exit 1
-          fi
-          code=$(curl -s -o response.json -w "%{http_code}" -X POST "$HOOK")
-          echo "HTTP status: $code"
-          cat response.json
-          echo
-          if [ "$code" -ge 400 ]; then
-            echo "Deploy hook call failed."
-            exit 1
-          fi
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build blog and website
+        run: node scripts/build-blog.mjs
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
