@@ -7,7 +7,7 @@ name: Daily Blog Publish Trigger
 
 on:
   schedule:
-    - cron: "35 3 * * *"
+    - cron: "35 18 * * *"
   workflow_dispatch:
 
 permissions:
