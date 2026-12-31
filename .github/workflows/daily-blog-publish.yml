@@ -5,8 +5,10 @@ on:
     branches:
       - main
 
+  on:
   schedule:
-  - cron: "35 3 * * *"
+    - cron: "30 0 * * *"
+  
 
   workflow_dispatch:
 
