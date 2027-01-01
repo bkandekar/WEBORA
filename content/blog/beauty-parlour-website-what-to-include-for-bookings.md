@@ -14,7 +14,7 @@ publishDate: "2027-01-01"
 publishTime: "00:00"
 updatedDate: "2027-01-01"
 readingTime: "9 min read"
-status: "scheduled"
+status: "published"
 featured: false
 ---
 
