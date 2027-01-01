@@ -5,10 +5,11 @@ on:
     branches:
       - main
 
-  
   schedule:
-    - cron: "30 0 * * *"
-  
+    # Every hour at minute 5 (UTC). A post goes live within about an hour
+    # after its publishDate + publishTime (IST). GitHub may start a scheduled
+    # run a few minutes late, and a missed run is covered by the next hour.
+    - cron: "5 * * * *"
 
   workflow_dispatch:
 
@@ -19,11 +20,12 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repository
@@ -34,8 +36,21 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Show current time (UTC and IST)
+        run: |
+          date -u
+          TZ=Asia/Kolkata date
+
       - name: Build blog and website
         run: node scripts/build-blog.mjs
+
+      - name: List published blog posts
+        run: |
+          if [ -f dist/blog-index.json ]; then
+            grep -o '"slug": *"[^"]*"' dist/blog-index.json | head -60 || true
+          else
+            echo "dist/blog-index.json not found"
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
